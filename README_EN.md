@@ -50,14 +50,7 @@
     <td width="260" align="center" valign="middle"><a href="https://www.toumingren.xyz/" target="_blank"><img src="./docs/images/toumingren.png" width="240" alt="toumingren" /></a></td>
     <td valign="middle">❤️ 感谢 <b><a href="https://www.toumingren.xyz/">透明人网关</a></b> 对 Oh My PPT 的赞助支持！<br/>高性价比 AI 聚合 API 网关——一套接口、一个 Key，海内外主流大模型一键通调！<br/>💥 <b>王牌底价</b><br/>🖼️ 生图单张低至 3 分钱！<br/>✅ GLM & DeepSeek 官方原版，价格直接砍半<br/>✅ 国模特惠分组，倍率低至 0.1，批量跑量成本拉满低<br/>✅ 高缓存命中率，重复请求更省 Token<br/>🧠 <b>支持模型能力</b><br/>文本：GPT、Claude、Gemini、DeepSeek、GLM，文案撰写、代码开发、方案脑暴、PPT 生成全都 hold 住<br/>图像：GPT-Image、Gemini，文生图、图编轻松调用<br/>⚙️ <b>接入省心</b>：线路稳定高速，兼容 OpenAI 格式，仅改一行 base_url 即可接入<br/>🎁 <b>长期惊喜福利</b>：不定时限时活动，充值直送余额；重大节日加码专属好礼，蹲优惠不踩空！<br/>无虚标、不混降级模型，开发者、工作室、批量业务调用首选！</td>
   </tr>
-  <tr>
-    <td width="260" align="center" valign="middle"><a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB" target="_blank"><img src="./docs/images/crazyToken-en.webp" width="240" alt="CrazyToken" /></a></td>
-    <td valign="middle">❤️ Thank you to <b><a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB">CrazyToken</a></b> for sponsoring <b>Oh My PPT</b>!<br/>CrazyToken provides APIs for <b>Claude, GPT, Gemini, Kimi, GLM, DeepSeek, Qwen, Grok</b>, and other leading models for brainstorming, outlining, HTML slide generation, and conversational editing. Choose the right model to take your ideas from concept to presentation.<br/>💰 <b>As low as <code>0.05×</code></b>: Save up to 99%, with transparent token-level billing.<br/>✨ <b>Official model access</b>: Native performance with no model substitution or long-context compression.<br/>⚡ <b>Fast, stable, and no concurrency caps</b>: Keep presentation generation and multiple rounds of revisions flowing.<br/>🎁 <b><code>$20</code> signup gift for new users</b>: Register through the <a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB">exclusive link</a> to receive trial credits, plus top-up bonuses and <b>one-on-one remote setup assistance</b> from a real person.</td>
-  </tr>
-  <tr>
-    <td width="260" align="center" valign="middle"><a href="https://mixtoken.ai/?code=GWZQRH" target="_blank"><img src="./docs/images/mixtoken.png" width="240" alt="Mixtoken" /></a></td>
-    <td valign="middle">❤️ 感谢 <b><a href="https://mixtoken.ai/?code=GWZQRH">Mixtoken</a></b> 对 Oh My PPT 的赞助支持！<br/>一站式接入主流 AI 模型 API，覆盖文本生成、图片创作与视频制作。一个 Key 调用所有模型！稳定高速，不掺水！<br/>🧠 语言模型：Claude、GPT、Gemini、DeepSeek 等，支持文案写作、代码开发和演示稿内容生成。<br/>🖼️ 图片模型：GPT-Image、Gemini 等，支持图片生成与编辑。<br/>🎥 视频模型：Seedance、MiniMax Hailuo H3、Grok 等，支持视频生成。<br/>✨ 新人体验：通过<a href="https://mixtoken.ai/?code=GWZQRH">专属链接</a>注册即可领取体验额度，测试模型效果。接入或使用中遇到问题，可联系人工客服。<br/>🌐 企业运营：由海外企业运营，具备企业资质，支持开具正规发票。</td>
-  </tr>
+
 </table>
 
 <a id="sponsors"></a>
