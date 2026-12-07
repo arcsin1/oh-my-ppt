@@ -23,7 +23,7 @@
 
 **Oh My PPT - Local-first AI Slide Deck, Image Generation & Editing Workbench**
 
-[中文](./README.md) | [New in v3.0](#v3) • [Why](#why) • [Features](#features) • [Workflow](#workflow) • [Changelog](./CHANGELOG.md) • [Usage Notes](#usage-notes)
+[中文](./README.md) | [New in v3.x](#v3) • [Why](#why) • [Features](#features) • [Workflow](#workflow) • [Changelog](./CHANGELOG.md) • [Usage Notes](#usage-notes)
 
   <p>
     AI-powered editable HTML, reinventing how next-generation presentations are made.<br/>
@@ -50,14 +50,6 @@
     <td width="260" align="center" valign="middle"><a href="https://www.toumingren.xyz/" target="_blank"><img src="./docs/images/toumingren.png" width="240" alt="toumingren" /></a></td>
     <td valign="middle">❤️ 感谢 <b><a href="https://www.toumingren.xyz/">透明人网关</a></b> 对 Oh My PPT 的赞助支持！<br/>高性价比 AI 聚合 API 网关——一套接口、一个 Key，海内外主流大模型一键通调！<br/>💥 <b>王牌底价</b><br/>🖼️ 生图单张低至 3 分钱！<br/>✅ GLM & DeepSeek 官方原版，价格直接砍半<br/>✅ 国模特惠分组，倍率低至 0.1，批量跑量成本拉满低<br/>✅ 高缓存命中率，重复请求更省 Token<br/>🧠 <b>支持模型能力</b><br/>文本：GPT、Claude、Gemini、DeepSeek、GLM，文案撰写、代码开发、方案脑暴、PPT 生成全都 hold 住<br/>图像：GPT-Image、Gemini，文生图、图编轻松调用<br/>⚙️ <b>接入省心</b>：线路稳定高速，兼容 OpenAI 格式，仅改一行 base_url 即可接入<br/>🎁 <b>长期惊喜福利</b>：不定时限时活动，充值直送余额；重大节日加码专属好礼，蹲优惠不踩空！<br/>无虚标、不混降级模型，开发者、工作室、批量业务调用首选！</td>
   </tr>
-  <tr>
-    <td width="260" align="center" valign="middle"><a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB" target="_blank"><img src="./docs/images/crazyToken-en.webp" width="240" alt="CrazyToken" /></a></td>
-    <td valign="middle">❤️ Thank you to <b><a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB">CrazyToken</a></b> for sponsoring <b>Oh My PPT</b>!<br/>CrazyToken provides APIs for <b>Claude, GPT, Gemini, Kimi, GLM, DeepSeek, Qwen, Grok</b>, and other leading models for brainstorming, outlining, HTML slide generation, and conversational editing. Choose the right model to take your ideas from concept to presentation.<br/>💰 <b>As low as <code>0.05×</code></b>: Save up to 99%, with transparent token-level billing.<br/>✨ <b>Official model access</b>: Native performance with no model substitution or long-context compression.<br/>⚡ <b>Fast, stable, and no concurrency caps</b>: Keep presentation generation and multiple rounds of revisions flowing.<br/>🎁 <b><code>$20</code> signup gift for new users</b>: Register through the <a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB">exclusive link</a> to receive trial credits, plus top-up bonuses and <b>one-on-one remote setup assistance</b> from a real person.</td>
-  </tr>
-  <tr>
-    <td width="260" align="center" valign="middle"><a href="https://mixtoken.ai/?code=GWZQRH" target="_blank"><img src="./docs/images/mixtoken.png" width="240" alt="Mixtoken" /></a></td>
-    <td valign="middle">❤️ 感谢 <b><a href="https://mixtoken.ai/?code=GWZQRH">Mixtoken</a></b> 对 Oh My PPT 的赞助支持！<br/>一站式接入主流 AI 模型 API，覆盖文本生成、图片创作与视频制作。一个 Key 调用所有模型！稳定高速，不掺水！<br/>🧠 语言模型：Claude、GPT、Gemini、DeepSeek 等，支持文案写作、代码开发和演示稿内容生成。<br/>🖼️ 图片模型：GPT-Image、Gemini 等，支持图片生成与编辑。<br/>🎥 视频模型：Seedance、MiniMax Hailuo H3、Grok 等，支持视频生成。<br/>✨ 新人体验：通过<a href="https://mixtoken.ai/?code=GWZQRH">专属链接</a>注册即可领取体验额度，测试模型效果。接入或使用中遇到问题，可联系人工客服。<br/>🌐 企业运营：由海外企业运营，具备企业资质，支持开具正规发票。</td>
-  </tr>
 </table>
 
 <a id="sponsors"></a>
@@ -73,7 +65,7 @@ Thanks to everyone who has supported Oh My PPT — see [SponsorsList.md](./Spons
 
 - [Sponsors](#sponsors-list)
 - [Backers](#sponsors)
-- [New in v3.0](#v3)
+- [New in v3.x](#v3)
 - [Why I Built This](#why)
 - [Import Legacy PPTX Templates for Editing](#pptx-import)
 - [Export Editable PPTX from the Desktop App](#pptx-export)
@@ -81,8 +73,6 @@ Thanks to everyone who has supported Oh My PPT — see [SponsorsList.md](./Spons
 - [Workflow](#workflow)
 - [100+ Built-in Styles & Style Management](#style-skills)
 - [AI Image Generation & Smart Visuals](#image-generation)
-- [Font Management](#fonts)
-- [Animation Support](#animations)
 - [Local Ollama Support](#ollama)
 - [Usage Notes](#usage-notes)
   - [Configure your models first](#config)
@@ -96,9 +86,9 @@ Thanks to everyone who has supported Oh My PPT — see [SponsorsList.md](./Spons
 ---
 
 <a id="v3"></a>
-## 🚀 New in v3.0
+## 🚀 New in v3.x
 
-A rebuilt workspace, 176 reusable layouts, style management, asset-to-deck creation, and a media workspace — all in place. Layouts, styles, assets, and media come together in one workspace.
+A rebuilt workspace, 176 reusable layouts, 100+ styles, asset-to-deck creation, and a media workspace are all in place; insertion, comments, motion, style switching, and template generation join the same workspace.
 
 | ![New Start Screen](./docs/images/v3-home.webp) | ![Asset-to-Deck](./docs/images/v3-create.webp) |
 | --- | --- |
@@ -109,6 +99,14 @@ A rebuilt workspace, 176 reusable layouts, style management, asset-to-deck creat
 | **📤 Multi-Format Export** — Editable PPTX, image-based PPTX, PNG, MP4, and PDF from one menu. | **🧱 Layout Library** — 176 reusable page skeletons, filterable by cover, contents, section, content, and closing. |
 | ![Style Manager](./docs/images/v3-style.webp) | ![Media Workspace](./docs/images/v3-media.webp) |
 | **🎨 Style Manager** — 100+ built-in styles, extract new ones from PPTX, HTML, or images, and favorite the ones you reuse. | **📽️ Media Workspace** — Generated images, videos, and assets organized in one place, ready to reuse. |
+| ![Insert Elements](./docs/images/v3-add-ele.webp) | ![Select & Chat Editing](./docs/images/v3-mark.webp) |
+| **🧩 Insert Elements** — Everyday elements live in one toolbar: text, shapes, icons, images, video, charts, formulas, tables, and GIFs land on the current page in one click. | **🎯 Select & Chat Editing** — Mark a region, then describe the change in chat; AI edits only inside the selection and leaves the rest untouched. |
+| ![Page Comments](./docs/images/v3-beizhu.webp) | ![Rulers & Guides](./docs/images/v3-comment.webp) |
+| **💬 Page Comments** — Comments attach to specific pages, filed and replied to in the side panel, so review notes stop scattering across chats. | **📐 Rulers & Guides** — Toggle rulers, grid, snapping, and guides for pixel-level alignment; slide sorter gives the whole deck a quick pacing check. |
+| ![Page Transitions](./docs/images/v3-page-anime.webp) | ![Element Animations](./docs/images/v3-ele-anime.webp) |
+| **🎬 Page Transitions** — Fade, slide, push, wipe, zoom, flip, and stacked-card transitions, with duration and easing adjustable. | **✨ Element Animations** — Set entrance, emphasis, and exit motion for a single element so key points land on cue; trigger automatically or on click. |
+| ![One-Click Style Switch](./docs/images/v3-style-switch.webp) | ![Template-Based Generation](./docs/images/v3-template-genarate.webp) |
+| **🎨 One-Click Style Switch** — Preview 100+ styles by scenario; one pick switches the whole deck's palette, type, and layout together. | **🧱 Template-Based Generation** — Upload a document or paste text, then choose a template layout page by page so existing design carries the new content. |
 
 <a id="why"></a>
 ## 🎯 Why I Built This
@@ -140,7 +138,7 @@ HTML-to-editable-PPTX generation and layout are **fully in-house**; complex char
 <a id="features"></a>
 ## ✅ What It Can Do
 
-- 🧭 **All-new v3.0 workspace** — The start screen offers four ways in: Quick Create, Assets to Deck, Chat Creation, and Import PPTX; templates, styles, layouts, fonts, and media live in one sidebar, with assets, usage stats, and HTML editing close at hand
+- 🧭 **All-new v3.x workspace** — The start screen offers four ways in: Quick Create, Assets to Deck, Chat Creation, and Import PPTX; templates, styles, layouts, fonts, and media live in one sidebar, with assets, usage stats, and HTML editing close at hand
 - 🖼️ **Asset-to-Deck** — Upload an outline and image assets together; AI reads each image, matches it to the right page by meaning, and builds an illustrated first draft
 - 🗺️ **Outline & visuals side by side** — Chapter outline, source materials, and per-page image matching are arranged in one space, so every text-image pairing is clear before generation
 - 🧱 **Layout library** — 176 reusable page skeletons, filterable by cover, contents, section, content, and closing; swap any page's layout with one click while keeping its text intact
@@ -201,7 +199,7 @@ Saved templates, styles, layouts, and fonts can all be reused in new work. You c
 <a id="style-skills"></a>
 ## 🎨 100+ Built-in Styles & Style Management
 
-100+ styles are built in: Minimal White, Cyber Neon, Bauhaus, Japanese Minimal, Xiaohongshu White, and more — favorite the ones you reach for often. Since v3.0 you can extract styles from PPTX, HTML, and images to build a library of your own; you can also upload a screenshot or design mockup and let AI extract its visual signature into a distinctive style and outline (requires a multimodal AI model).
+100+ styles are built in: Minimal White, Cyber Neon, Bauhaus, Japanese Minimal, Xiaohongshu White, and more — favorite the ones you reach for often. Since v3.x you can extract styles from PPTX, HTML, and images to build a library of your own; you can also upload a screenshot or design mockup and let AI extract its visual signature into a distinctive style and outline (requires a multimodal AI model).
 
 To create your own Style Skill, use the official style generation package: [arcsin1/style-generate-skill](https://github.com/arcsin1/style-generate-skill). It helps turn reference designs, palettes, and layout requirements into importable Oh My PPT style packages.
 
@@ -220,37 +218,6 @@ Image generation has two entry points for deck-wide visuals and targeted additio
 Built-in provider presets include Jimeng 3.0 / 4.0, Agnes AI, Seedream, SiliconFlow, Gemini, and OpenAI-compatible image APIs; text and image models are configured separately, and an image endpoint becomes available only after passing a real test under **Settings → Image Models**.
 
 Successful outputs are archived in the media workspace and the session's local asset directory, ready to edit, replace, export, or move with the session. Automatic visuals keep the canvas format and never replace images you uploaded. Image requests are sent to the provider you choose — follow its privacy and content policies.
-
-<a id="fonts"></a>
-## 🔤 Font Management
-
-14 curated Google Fonts are built in (including CJK families). You can also upload local `.woff2` font files and customize the font name, category (sans-serif, serif, handwriting, monospace, and more), role (title / body), and script type (Latin / CJK).
-
-When creating a deck, you can choose **title fonts** and **body fonts** separately, or let AI automatically match the best font pair based on the topic and style. When exporting to PPTX, used fonts are automatically embedded so the deck displays consistently on other computers.
-
-<a id="animations"></a>
-## 🎬 Animation Support
-
-Oh My PPT generates HTML slides with 16+ slide transition effects, 38 element animation types, and a local **Anime.js v4** runtime — animations are also supported in exported PPTX. During generation or chat-based editing, the AI can add presentation motion to whole slide elements such as titles, metric cards, images, chart containers, and step blocks.
-
-In addition to AI-generated motion, edit mode lets you select an individual element and configure its entrance, emphasis, or exit effect, together with automatic or click triggering, duration, and direction.
-
-Animations are designed for real presentation flow: content can appear step by step with the speaker's rhythm instead of showing everything on the slide at once. This works well for reports, pitches, classes, and product walkthroughs.
-
-Common animation expressions include:
-
-- **Fade in**: lightweight transitions when modules appear.
-- **Slide-in motion**: short movement from top, bottom, left, or right for titles, cards, and lists.
-- **Scale emphasis**: gently enlarge key numbers or conclusion cards, then settle back.
-- **Staggered reveal**: reveal cards or bullets one after another.
-- **Click-to-reveal**: reveal content step by step during presentation, so the deck follows your speaking pace.
-
-Whole-element animation is preferred over splitting text into many tiny moving fragments. It keeps slides readable, stable, and easier to export or edit later. Animations are meant to guide attention and show hierarchy, so complex timelines, high-frequency flashing, infinite loops, and large shaking motion are not recommended.
-
-<p>
-  <img src="./docs/images/anime.webp" alt="Oh My PPT Animation Settings" width="40%" />
-  <img src="./docs/video/anime.gif" alt="Oh My PPT Animation Demo" width="40%" />
-</p>
 
 <a id="ollama"></a>
 ## 🦙 Local Ollama Support (OpenAI-Compatible)

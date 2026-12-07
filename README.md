@@ -36,7 +36,7 @@
 
 **Oh My PPT - 本地优先的 AI PPT、配图生成与编辑工具**
 
-[English](./README_EN.md) | [全新 v3.0](#v3) • [为什么做这个](#why) • [能做什么](#features) • [使用流程](#workflow) • [更新日志](./CHANGELOG.md) • [使用问题](#usage-notes)
+[English](./README_EN.md) | [全新 v3.x](#v3) • [为什么做这个](#why) • [能做什么](#features) • [使用流程](#workflow) • [更新日志](./CHANGELOG.md) • [使用问题](#usage-notes)
 
   <p>
     AI+ 驱动可编辑 HTML，重构下一代 PPT 生产方式。<br/>
@@ -64,14 +64,7 @@
     <td width="260" align="center" valign="middle"><a href="https://www.toumingren.xyz/register?aff=TJ73QWYB" target="_blank"><img src="./docs/images/toumingren.png" width="240" alt="透明人" /></a></td>
     <td valign="middle">❤️ 感谢 <b><a href="https://www.toumingren.xyz/register?aff=TJ73QWYB">透明人网关</a></b> 对 Oh My PPT 的赞助支持！<br/>高性价比 AI 聚合 API 网关——一套接口、一个 Key，海内外主流大模型一键通调！<br/>💥 <b>王牌底价</b><br/>🖼️ 生图单张低至 3 分钱！<br/>✅ GLM & DeepSeek 官方原版，价格直接砍半<br/>✅ 国模特惠分组，倍率低至 0.1，批量跑量成本拉满低<br/>✅ 高缓存命中率，重复请求更省 Token<br/>🧠 <b>支持模型能力</b><br/>文本：GPT、Claude、Gemini、DeepSeek、GLM，文案撰写、代码开发、方案脑暴、PPT 生成全都 hold 住<br/>图像：GPT-Image、Gemini，文生图、图编轻松调用<br/>⚙️ <b>接入省心</b>：线路稳定高速，兼容 OpenAI 格式，仅改一行 base_url 即可接入<br/>🎁 <b>长期惊喜福利</b>：不定时限时活动，充值直送余额；重大节日加码专属好礼，蹲优惠不踩空！<br/>无虚标、不混降级模型，开发者、工作室、批量业务调用首选！</td>
   </tr>
-  <tr>
-    <td width="260" align="center" valign="middle"><a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB" target="_blank"><img src="./docs/images/crazyToken-cn.webp" width="240" alt="CrazyToken" /></a></td>
-    <td valign="middle">❤️ 感谢 <b><a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB">CrazyToken</a></b> 赞助支持 <b>Oh My PPT</b>！<br/>CrazyToken 提供 <b>Claude、GPT、Gemini、Kimi、GLM、DeepSeek、Qwen、Grok</b> 等主流模型 API，覆盖主题构思、大纲规划、HTML 幻灯片生成与对话式修改，从想法到演示稿，灵活选择合适的模型。<br/>💰 <b>低至 <code>0.05×</code></b>：最高省99%，Token 级账单透明可查。<br/>✨ <b>官方原生通道</b>：不掺水、不混模、不压缩长上下文，保持模型原生输出体验。<br/>⚡ <b>稳定高速，高并发不限流</b>：让演示稿生成与多轮修改更顺畅。<br/>🎁 <b>新用户注册赠送 <code>$20</code></b>：通过<a href="https://www.aiyoyoo.com/register?aff=PQP2BB2SSRVB">专属链接</a>注册即领体验额度，充值额外加赠；提供 <b>1 对 1 真人远程配置服务</b>，轻松接入，开箱即用。</td>
-  </tr>
-  <tr>
-    <td width="260" align="center" valign="middle"><a href="https://mixtoken.ai/?code=GWZQRH" target="_blank"><img src="./docs/images/mixtoken.png" width="240" alt="Mixtoken" /></a></td>
-    <td valign="middle">❤️ 感谢 <b><a href="https://mixtoken.ai/?code=GWZQRH">Mixtoken</a></b> 对 Oh My PPT 的支持！<br/>一站式接入主流 AI 模型 API，覆盖文本生成、图片创作与视频制作。一个 Key 调用所有模型！稳定高速，不掺水！<br/>🧠 语言模型：Claude、GPT、Gemini、DeepSeek 等，支持文案写作、代码开发和演示稿内容生成。<br/>🖼️ 图片模型：GPT-Image、Gemini 等，支持图片生成与编辑。<br/>🎥 视频模型：Seedance、MiniMax Hailuo H3、Grok 等，支持视频生成。<br/>✨ 新人体验：通过<a href="https://mixtoken.ai/?code=GWZQRH">专属链接</a>注册即可领取体验额度，测试模型效果。接入或使用中遇到问题，可联系人工客服。<br/>🌐 企业运营：由海外企业运营，具备企业资质，支持开具正规发票。</td>
-  </tr>
+
 </table>
 
 <a id="sponsors"></a>
@@ -87,7 +80,7 @@
 
 - [赞助商](#sponsors-list)
 - [赞助者](#sponsors)
-- [全新 v3.0 能力总览](#v3)
+- [全新 v3.x 能力总览](#v3)
 - [为什么做这个](#why)
 - [旧 PPTX 模板导入编辑](#pptx-import)
 - [客户端导出可编辑 PPTX](#pptx-export)
@@ -95,8 +88,6 @@
 - [使用流程](#workflow)
 - [内置 100+ 风格与风格管理](#style-skills)
 - [AI 生图与智能配图](#image-generation)
-- [字体管理](#fonts)
-- [动画支持](#animations)
 - [支持本地 Ollama 模型](#ollama)
 - [使用问题汇总](#usage-notes)
   - [别忘了填写模型配置](#config)
@@ -110,9 +101,9 @@
 ---
 
 <a id="v3"></a>
-## 🚀 全新 v3.0 能力总览
+## 🚀 全新 v3.x 能力总览
 
-全新工作台、176 个可复用版式、风格管理、素材成稿与媒体工作台，已经全部就位。版式、风格、素材与媒体，收进同一个工作台。
+全新工作台、176 个可复用版式、100+ 风格、素材成稿与媒体工作台全部就位；插入、批注、动画、换风格与模板生成，也收进同一个工作台。
 
 | ![全新起始页](./docs/images/v3-home.webp) | ![素材成稿](./docs/images/v3-create.webp) |
 | --- | --- |
@@ -123,6 +114,14 @@
 | **📤 多格式导出** — 可编辑 PPTX、纯图 PPTX、PNG、MP4、PDF 一站导出。 | **🧱 版式库** — 176 个可复用页面骨架，封面、目录、章节、内容与结束页按需筛选。 |
 | ![风格管理](./docs/images/v3-style.webp) | ![媒体工作台](./docs/images/v3-media.webp) |
 | **🎨 风格管理** — 100+ 内置风格，支持从 PPTX、HTML 与图片中提取，常用风格一键收藏。 | **📽️ 媒体工作台** — 生图、视频与素材统一归档，历史生成随取随用。 |
+| ![插入元素](./docs/images/v3-add-ele.webp) | ![标选区域对话修改](./docs/images/v3-mark.webp) |
+| **🧩 插入元素** — 常用元素收进一排工具栏：文字、图形、图标、图片、视频、图表、公式、表格与 GIF，点一下就能落到当前页。 | **🎯 标选区域对话修改** — 在页面上标选一块区域，再用对话说明想怎么改；AI 只动框内内容，框外保持原样。 |
+| ![页面批注](./docs/images/v3-beizhu.webp) | ![视图与参考线](./docs/images/v3-comment.webp) |
+| **💬 页面批注** — 批注挂在具体页面上，右侧面板按页归档、查看和回复，评审意见不再散在聊天记录里。 | **📐 视图与参考线** — 标尺、网格、吸附与参考线随手开关，把元素对齐到像素级；幻灯片浏览快速检查整套节奏。 |
+| ![切页动画](./docs/images/v3-page-anime.webp) | ![元素动画](./docs/images/v3-ele-anime.webp) |
+| **🎬 切页动画** — 淡入淡出、横向滑入、上推、推入、擦除、缩放、翻转与卡片层层叠，时长和缓动都能调。 | **✨ 元素动画** — 给单个元素设置入场、强调、退场，让重点按讲解节奏出现；支持自动或单击触发。 |
+| ![一键切换风格](./docs/images/v3-style-switch.webp) | ![用模板生成](./docs/images/v3-template-genarate.webp) |
+| **🎨 一键切换风格** — 100+ 款风格整库预览，按场景筛选；选中后整套配色、字体与版式一起切换。 | **🧱 用模板生成** — 上传文档或粘贴文本，解析后逐页挑选模板版式，用现成设计承接新内容。 |
 
 <a id="why"></a>
 ## 🎯 为什么做这个
@@ -154,7 +153,7 @@ HTML 到可编辑 PPTX 的生成与排版均为 **纯自研**；复杂图表、�
 <a id="features"></a>
 ## ✅ 能做什么
 
-- 🧭 **全新 v3.0 工作台** — 起始页提供快速创建、素材成稿、对话创作、导入 PPTX 四个入口；模板、风格、版式、字体、媒体等素材统一收进侧边栏，资产、用量与网页编辑就近可用
+- 🧭 **全新 v3.x 工作台** — 起始页提供快速创建、素材成稿、对话创作、导入 PPTX 四个入口；模板、风格、版式、字体、媒体等素材统一收进侧边栏，资产、用量与网页编辑就近可用
 - 🖼️ **素材成稿** — 同时上传大纲与图片素材，AI 逐张理解图片内容，再按页面语义自动分配到合适页面，直接生成带图初稿
 - 🗺️ **大纲与配图同屏编排** — 章节大纲、素材与逐页配图在同一个空间里梳理，生成前就能确认每一页的图文关系
 - 🧱 **版式库** — 内置 176 个可复用页面骨架，按封面、目录、章节、内容、结束页筛选；单页排版不满意可一键换版式，文字内容原样保留
@@ -215,7 +214,7 @@ HTML 到可编辑 PPTX 的生成与排版均为 **纯自研**；复杂图表、�
 <a id="style-skills"></a>
 ## 🎨 内置 100+ 风格与风格管理
 
-内置 100+ 风格：极简白、赛博霓虹、包豪斯、日式简约、小红书白… 常用风格可以一键收藏。v3.0 起支持从 PPTX、HTML 与图片中提取风格，沉淀成自己的风格库；也支持上传截图/设计稿，自动识别视觉特征并生成独特风格与演示大纲（需使用支持多模态的 AI 模型）。
+内置 100+ 风格：极简白、赛博霓虹、包豪斯、日式简约、小红书白… 常用风格可以一键收藏。v3.x 起支持从 PPTX、HTML 与图片中提取风格，沉淀成自己的风格库；也支持上传截图/设计稿，自动识别视觉特征并生成独特风格与演示大纲（需使用支持多模态的 AI 模型）。
 
 想制作自己的风格 Skill，可以使用官方风格生成包：[arcsin1/style-generate-skill](https://github.com/arcsin1/style-generate-skill)。它适合把参考设计、配色和排版要求整理成可导入 Oh My PPT 的风格包。
 
@@ -234,37 +233,6 @@ HTML 到可编辑 PPTX 的生成与排版均为 **纯自研**；复杂图表、�
 内置 Provider 包括即梦 3.0 / 4.0、Agnes AI、Seedream、硅基流动、Gemini 及 OpenAI 兼容图片接口；文本模型与生图模型是两套独立配置，生图端点需在「设置 → 生图模型」测试成功后才能使用。
 
 生成的图片会归档到媒体工作台和当前会话的本地素材目录，可继续编辑、替换、导出或随会话迁移；自动配图不会改变页面尺寸，也不会覆盖手动上传的图片。生图请求会发送到所选 Provider，请遵循其隐私与内容政策。
-
-<a id="fonts"></a>
-## 🔤 字体管理
-
-内置 14 款精选 Google 字体（含中文字体），同时支持上传本地 `.woff2` 字体文件，可自定义字体名称、分类（无衬线/衬线/手写/等宽等）、用途（标题/正文）和语言类型（拉丁/CJK）。
-
-创建演示稿时，可以分别指定**标题字体**和**正文字体**，也可以交给 AI 根据演示主题和风格自动匹配最合适的字体组合。导出 PPTX 时，已使用的字体会自动嵌入到文件中，确保在其他电脑上打开时字体显示一致。
-
-<a id="animations"></a>
-## 🎬 动画支持
-
-Oh My PPT 的页面是 HTML 幻灯片，支持 16+ 种页面切换动画，内置 38 种元素动画类型与本地 **Anime.js v4** 动画运行时，导出 PPTX 也支持动画。生成或编辑页面时，可以让 AI 为标题、数据卡片、图片、图表容器、步骤模块等整块元素添加演示动画。
-
-除了由 AI 自动添加动画，也可以在编辑模式中直接选中单个元素，为它设置入场、强调或退出效果，并调整自动播放或点击触发、动画时长和进入方向。
-
-动画更偏向真实演讲场景：让内容按讲述节奏逐步出现，而不是一页内容一次性全部铺开。适合汇报、路演、课堂演示和产品讲解。
-
-目前支持这些常用表达：
-
-- **淡入**：模块出现时轻量过渡。
-- **位移入场**：从上、下、左、右短距离滑入，适合标题、卡片和列表。
-- **缩放强调**：关键数字或结论卡片轻微放大后回落。
-- **错峰展示**：多张卡片或多条要点按顺序依次出现。
-- **点击逐条出现**：演示时通过点击逐步展开内容，方便按讲述节奏推进。
-
-更推荐使用「整个元素」的动画，而不是把文字拆成很多碎片逐字乱动。这样画面更稳、可读性更好，也更适合导出和二次编辑。动画主要用于引导视线和表达层级，不建议做复杂时间线、高频闪烁、无限循环或大幅抖动。
-
-<p>
-  <img src="./docs/images/anime.webp" alt="Oh My PPT 动画设置" width="40%" />
-  <img src="./docs/video/anime.gif" alt="Oh My PPT 动画演示" width="40%" />
-</p>
 
 <a id="ollama"></a>
 ## 🦙 支持本地 Ollama 模型（OpenAI 兼容）
