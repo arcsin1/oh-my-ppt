@@ -57,7 +57,6 @@
 
 感谢每一位支持过 Oh My PPT 的朋友，完整列表见 [SponsorsList.md](./SponsorsList.md)。
 
----
 
 <div><img src="./docs/images/v3-home.webp"/></div>
 
