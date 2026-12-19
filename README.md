@@ -45,7 +45,7 @@
     Local-first · Your models, your workflow.
   </p>
 
-   [官网](https://www.ohmyppt.cc) | [下载安装包](https://github.com/arcsin1/oh-my-ppt/releases) ｜ [帮助中心](https://www.ohmyppt.cc/#/help)
+   [官网](https://www.ohmyppt.xyz) | [下载安装包](https://github.com/arcsin1/oh-my-ppt/releases) ｜ [帮助中心](https://www.ohmyppt.xyz)
 
 </div>
 
