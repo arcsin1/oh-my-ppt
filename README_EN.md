@@ -32,7 +32,7 @@
     Local-first · Your models, your workflow.
   </p>
 
-  [Website](https://www.ohmyppt.cc) | [Download](https://github.com/arcsin1/oh-my-ppt/releases)
+  [Website](https://www.ohmyppt.xyz) | [Download](https://github.com/arcsin1/oh-my-ppt/releases)
 
 </div>
 
