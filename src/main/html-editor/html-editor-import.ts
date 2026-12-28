@@ -3,18 +3,6 @@ import path from 'node:path'
 import * as cheerio from 'cheerio'
 import type { AnyNode } from 'domhandler'
 
-/**
- * 独立 HTML 编辑器（/edit-html）的导入归一化纯函数。
- *
- * 与 session-edit 完全解耦：不读 DB、不写 git、不碰 session 项目目录。
- * 仅做两件事：
- *   1. 轻量包裹成 slide 脚手架（`main.ppt-page-root[data-ppt-guard-root]` + `.ppt-page-fit-scope`），
- *      只固定设计宽度、不限定高度（document/滚动模式，支持长页）。
- *   2. 把相对资源引用改写为指向源文件目录的 `file://` URL，使工作文件 webview 仍能加载同目录资源。
- *
- * 全部为纯函数（html in → html out），便于单测。
- */
-
 export const DEFAULT_DESIGN_WIDTH = 1280
 
 const PROTOCOL_RE = /^(https?:|data:|blob:|file:|mailto:|tel:|javascript:|#|\/\/)/i

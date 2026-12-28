@@ -50,7 +50,6 @@ export function Sidebar(): React.JSX.Element {
     { path: '/fonts', icon: Type, label: t('nav.fonts') },
     { path: '/token-usage', icon: ChartNoAxesCombined, label: t('nav.tokenUsage') },
     { path: '/settings', icon: Settings, label: t('nav.settings') },
-    { path: '/edit-html', icon: FileCode2, label: t('nav.editHtml') }
   ]
 
   return (
